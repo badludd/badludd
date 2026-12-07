@@ -13,3 +13,6 @@ Along the way, I build standalone tools and features for real workflows, and con
 
 #### Exploring
 `AI Agents for Knowledge Work` · `CLI / TUI Workflows` · `Browser & Local-first Automation`
+
+#### Contact
+[hi@badludd.com](mailto:hi@badludd.com)
